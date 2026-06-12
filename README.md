@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Samandar 👋
 
-<!--
-**13samandar/13samandar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at Osan University
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Python
+- Java
+- HTML
+- CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Student Grade Management System
+- Python Calculator
+- Password Generator
+- Number Guessing Game
+
+## 📚 Currently Learning
+- Python Development
+- Java Programming
+- Web Development
+- Information Security
+- Linux
+
+## 🌍 Location
+Osan, South Korea
+
+## 🎯 Goal
+To become a professional Software Engineer and Python Developer.
+
+## 📫 Contact
+Upwork Freelancer
